@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 324" role="img" aria-labelledby="title">
+<title id="title">Схема рендера: две стопки плоских слоёв XY и ZY</title>
+<rect width="780" height="324" rx="20" fill="#111926"/>
+<g stroke-width="2"><path d="M90 122 275 69V216L90 269Z" fill="#263753" stroke="#6c9ee3"/><path d="M120 108 305 55V202L120 255Z" fill="#233f60" stroke="#89b6f1"/><path d="M150 94 335 41V188L150 241Z" fill="#2d5874" stroke="#a1d0fa"/>
+<path d="M684 122 498 69V216L684 269Z" fill="#26394a" stroke="#62bda4"/><path d="M654 108 468 55V202L654 255Z" fill="#294e55" stroke="#77d2b5"/><path d="M624 94 438 41V188L624 241Z" fill="#32635e" stroke="#9df3ce"/></g>
+<g fill="#f5f6fe" font-family="monospace" font-size="24"><text x="187" y="286">XY / Z</text><text x="502" y="286">ZY / X</text></g>
+</svg>
